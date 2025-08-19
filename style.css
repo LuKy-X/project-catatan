@@ -1,0 +1,6 @@
+body {
+    width: 100px;
+    justify-content: space-between;
+    -webkit-line-clamp: 5; /* Maksimal 3 baris */
+    justify-content: end;
+}

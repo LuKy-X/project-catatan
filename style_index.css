@@ -1,0 +1,48 @@
+/* Menambahkan gambar sebagai latar belakang */
+body {
+    background-image: url('uploads/cover_p3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+.container {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.notes {
+    background-color: #2f5e8d;
+    border-radius: 5px;
+}
+.title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+.quote {
+    font-style: italic;
+    font-size: 1.25rem;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.btn-custom {
+    display: block;
+    width: 200px;
+    margin: 0 auto;
+    background-color: #2f5e8d;
+    color: black;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    text-decoration: none;
+}
+.btn-custom:hover {
+    background: linear-gradient(to right, #2c3e50, #1a252f);
+    color: white;
+}
